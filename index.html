@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Rivera — Creative Full-Stack & UI Developer</title>
+  <meta name="description" content="Portfolio of Alex Rivera, an elite Creative Full-Stack & UI Developer specializing in high-performance web applications, interactive 3D experiences, and modern UI engineering.">
+  <meta name="keywords" content="Alex Rivera, Web Developer, Full-Stack Developer, UI UX Developer, GSAP, React, Next.js, WebGL, Creative Developer">
+  <meta name="author" content="Alex Rivera">
+  
+  <!-- Open Graph / Social Media Meta -->
+  <meta property="og:title" content="Alex Rivera — Creative Full-Stack & UI Developer">
+  <meta property="og:description" content="Crafting Next-Gen Digital Experiences & High-Performance Web Apps. View selected works and interactive showcase.">
+  <meta property="og:type" content="website">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  
+  <!-- Google Fonts: Syne & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Reading Progress Indicator Bar -->
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <!-- Custom Interactive Follower Cursor -->
+  <div class="custom-cursor-dot" id="cursorDot"></div>
+  <div class="custom-cursor-ring" id="cursorRing"></div>
+
+  <!-- Ambient Glow Background Orbs -->
+  <div class="ambient-glow-container">
+    <div class="glow-orb glow-orb-1" id="orb1"></div>
+    <div class="glow-orb glow-orb-2" id="orb2"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-header">
+      <span>ALEX RIVERA // PORTFOLIO</span>
+      <span>SYSTEM READY</span>
+    </div>
+    <div class="preloader-counter-wrapper">
+      <div class="preloader-counter" id="preloaderCounter">0%</div>
+      <div class="preloader-bar-bg">
+        <div class="preloader-bar-fill" id="preloaderBar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation Bar -->
+  <header class="header" id="mainHeader">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo magnetic-target">
+        ALEX RIVERA<span class="logo-dot">.</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#about" class="nav-link magnetic-target">About</a></li>
+          <li><a href="#skills" class="nav-link magnetic-target">Skills</a></li>
+          <li><a href="#projects" class="nav-link magnetic-target">Selected Works</a></li>
+          <li><a href="#experience" class="nav-link magnetic-target">Impact</a></li>
+          <li><a href="#contact" class="nav-link magnetic-target">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="magnetic-btn magnetic-target">
+          <span>Get in Touch</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay Drawer -->
+  <div class="mobile-nav-overlay" id="mobileOverlay">
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Selected Works</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Impact</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Hero Text & CTAs -->
+          <div class="hero-content">
+            <div class="badge">
+              <span class="badge-dot"></span>
+              <span>Available for Q3 & Q4 Projects</span>
+            </div>
+
+            <h1 class="hero-title" id="heroTitle">
+              Crafting <span class="gradient-text">Next-Gen</span><br>Digital Experiences &<br>High-Performance Web Apps
+            </h1>
+
+            <p class="hero-subtitle" id="heroSubtitle">
+              Creative Full-Stack & UI Developer blending high-end interactive aesthetics with resilient software architecture. Specialist in React, Next.js, Node, GSAP & WebGL.
+            </p>
+
+            <div class="hero-badges-row">
+              <span class="project-tag">⚡ 5+ Years Exp</span>
+              <span class="project-tag">🚀 Full-Stack Engineering</span>
+              <span class="project-tag">🎨 Award-Winning UI/UX</span>
+            </div>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="magnetic-btn magnetic-target">
+                <span>View Selected Work</span>
+                <i class="fa-solid fa-arrow-down" style="font-size: 0.85rem;"></i>
+              </a>
+              <a href="#contact" class="magnetic-btn secondary-btn magnetic-target">
+                <span>Contact Me</span>
+                <i class="fa-regular fa-envelope" style="font-size: 0.85rem;"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero 3D Interactive Graphic Tilt Card -->
+          <div class="hero-visual-wrapper">
+            <div class="tilt-card" id="heroTiltCard">
+              <div class="tilt-card-inner">
+                <img src="assets/hero_orb.png" alt="3D Abstract Visual Element" class="tilt-card-img" />
+                
+                <!-- Floating Real-Time Code Badges -->
+                <div class="floating-code-tag tag-top-right">
+                  <i class="fa-solid fa-code"></i> &lt;CreativeDev /&gt;
+                </div>
+                <div class="floating-code-tag tag-bottom-left">
+                  <i class="fa-solid fa-bolt"></i> 60 FPS Motion
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tech Stack Marquee Ticker -->
+    <section class="marquee-section" id="skills">
+      <div class="marquee-container">
+        <!-- Track 1: Scroll Left -->
+        <div class="marquee-track track-left">
+          <div class="skill-pill"><i class="fa-brands fa-react"></i> React.js</div>
+          <div class="skill-pill"><i class="fa-brands fa-node-js"></i> Node.js</div>
+          <div class="skill-pill"><i class="fa-solid fa-wind"></i> Tailwind CSS</div>
+          <div class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
+          <div class="skill-pill"><i class="fa-solid fa-cube"></i> GSAP 3 Motion</div>
+          <div class="skill-pill"><i class="fa-solid fa-shapes"></i> Three.js / WebGL</div>
+          <div class="skill-pill"><i class="fa-brands fa-figma"></i> Figma Design</div>
+          <!-- Duplicated for Infinite Ticker Effect -->
+          <div class="skill-pill"><i class="fa-brands fa-react"></i> React.js</div>
+          <div class="skill-pill"><i class="fa-brands fa-node-js"></i> Node.js</div>
+          <div class="skill-pill"><i class="fa-solid fa-wind"></i> Tailwind CSS</div>
+          <div class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
+          <div class="skill-pill"><i class="fa-solid fa-cube"></i> GSAP 3 Motion</div>
+          <div class="skill-pill"><i class="fa-solid fa-shapes"></i> Three.js / WebGL</div>
+          <div class="skill-pill"><i class="fa-brands fa-figma"></i> Figma Design</div>
+        </div>
+
+        <!-- Track 2: Scroll Right -->
+        <div class="marquee-track track-right">
+          <div class="skill-pill"><i class="fa-solid fa-layer-group"></i> Next.js 14</div>
+          <div class="skill-pill"><i class="fa-solid fa-code-branch"></i> TypeScript</div>
+          <div class="skill-pill"><i class="fa-solid fa-database"></i> PostgreSQL / Prisma</div>
+          <div class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git DevOps</div>
+          <div class="skill-pill"><i class="fa-solid fa-cloud"></i> REST & GraphQL</div>
+          <div class="skill-pill"><i class="fa-brands fa-docker"></i> Docker</div>
+          <div class="skill-pill"><i class="fa-solid fa-gauge-high"></i> Core Web Vitals</div>
+          <!-- Duplicated for Infinite Ticker Effect -->
+          <div class="skill-pill"><i class="fa-solid fa-layer-group"></i> Next.js 14</div>
+          <div class="skill-pill"><i class="fa-solid fa-code-branch"></i> TypeScript</div>
+          <div class="skill-pill"><i class="fa-solid fa-database"></i> PostgreSQL / Prisma</div>
+          <div class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git DevOps</div>
+          <div class="skill-pill"><i class="fa-solid fa-cloud"></i> REST & GraphQL</div>
+          <div class="skill-pill"><i class="fa-brands fa-docker"></i> Docker</div>
+          <div class="skill-pill"><i class="fa-solid fa-gauge-high"></i> Core Web Vitals</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Engineering Philosophy Section -->
+    <section class="section-padding" id="about">
+      <div class="container">
+        <div class="section-label">Engineering Philosophy</div>
+
+        <h2 class="about-scrub-text" id="aboutScrubText">
+          I bridge the gap between creative visual artistry and complex software engineering. Every line of code is structured for peak performance, accessibility, and micro-interaction perfection.
+        </h2>
+
+        <div class="about-cards-grid">
+          
+          <div class="glass-card">
+            <div class="card-icon">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <h3 class="card-title">Performance First</h3>
+            <p class="card-desc">
+              Lightweight architectures engineered for 100/100 Lighthouse performance scores, instant LCP, and ultra-smooth 60fps animations.
+            </p>
+          </div>
+
+          <div class="glass-card">
+            <div class="card-icon">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="card-title">Micro-Interactions</h3>
+            <p class="card-desc">
+              Thoughtful hover states, kinetic typography, dynamic physics, and custom cursors that elevate user immersion without cognitive fatigue.
+            </p>
+          </div>
+
+          <div class="glass-card">
+            <div class="card-icon">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3 class="card-title">Scalable Systems</h3>
+            <p class="card-desc">
+              Clean modular code bases, strict component-driven design systems, and robust full-stack API architectures built for growth.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3D Sphere Experience Showcase Section -->
+    <section class="section-padding showcase-3d-section" id="sphere3dSection">
+      <div class="container">
+        <div class="showcase-3d-grid">
+          
+          <div class="showcase-3d-info">
+            <div class="section-label">Spatial WebGL Engine</div>
+            <h2 class="section-title">Interactive <span class="gradient-text">3D Sphere Core</span></h2>
+            <p class="hero-subtitle">
+              A real-time WebGL canvas object powered by custom Three.js shaders and GSAP ScrollTrigger timeline interpolation. Move your cursor to tilt or scroll down to rotate and morph the geometry.
+            </p>
+            <div class="showcase-3d-stats">
+              <div class="showcase-tag"><i class="fa-solid fa-cube"></i> Three.js WebGL Engine</div>
+              <div class="showcase-tag"><i class="fa-solid fa-bolt"></i> GSAP ScrollTrigger Scrub</div>
+              <div class="showcase-tag"><i class="fa-solid fa-atom"></i> 60 FPS Particle Mesh</div>
+            </div>
+          </div>
+          
+          <div class="showcase-3d-canvas-wrapper" id="canvas3dWrapper">
+            <canvas id="circle3dCanvas"></canvas>
+            <div class="canvas-badge">
+              <i class="fa-solid fa-compass-drafting"></i> 3D Sphere Mesh Active
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Works / Projects Showcase Section -->
+    <section class="section-padding" id="projects">
+      <div class="container">
+        <div class="projects-section-header">
+          <div>
+            <div class="section-label">Featured Projects</div>
+            <h2 class="section-title">Selected Works <span class="gradient-text">(2023 - 2026)</span></h2>
+          </div>
+          <p class="hero-subtitle" style="max-width: 440px;">
+            A collection of web applications, AI platforms, and spatial digital products built with precision.
+          </p>
+        </div>
+
+        <!-- Pinned Layered Projects Container -->
+        <div class="projects-stack-container" id="projectsStack">
+          
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="project-info">
+              <span class="project-number">PROJECT // 01</span>
+              <h3 class="project-title">Aura AI — SaaS Intelligence Platform</h3>
+              <p class="project-desc">
+                An enterprise-grade generative AI analytics dashboard with real-time streaming charts, customizable web components, and dynamic dark mode interface.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Next.js 14</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">Tailwind</span>
+                <span class="project-tag">GSAP</span>
+              </div>
+              <div class="project-links">
+                <a href="#contact" class="magnetic-btn magnetic-target" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
+                  <span>Live Preview</span>
+                  <i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill magnetic-target" style="padding: 0.6rem 1rem; font-size: 0.85rem;">
+                  <i class="fa-brands fa-github"></i> Source
+                </a>
+              </div>
+            </div>
+            <div class="project-media">
+              <img src="assets/project_1.png" alt="Aura AI SaaS Platform Screenshot" class="project-img" />
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="project-info">
+              <span class="project-number">PROJECT // 02</span>
+              <h3 class="project-title">Apex Crypto — Web3 Asset Exchange</h3>
+              <p class="project-desc">
+                A high-frequency Web3 trading desk featuring interactive order books, real-time WebSocket price feeds, and custom WebGL particle charts.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Three.js</span>
+                <span class="project-tag">WebSockets</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Chart.js</span>
+              </div>
+              <div class="project-links">
+                <a href="#contact" class="magnetic-btn magnetic-target" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
+                  <span>Live Preview</span>
+                  <i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill magnetic-target" style="padding: 0.6rem 1rem; font-size: 0.85rem;">
+                  <i class="fa-brands fa-github"></i> Source
+                </a>
+              </div>
+            </div>
+            <div class="project-media">
+              <img src="assets/project_2.png" alt="Apex Crypto Asset Exchange Screenshot" class="project-img" />
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="project-info">
+              <span class="project-number">PROJECT // 03</span>
+              <h3 class="project-title">Nebula Studio — Spatial Web Experience</h3>
+              <p class="project-desc">
+                An award-winning agency portfolio site with 3D canvas interactions, camera transitions, kinetic text effects, and seamless page transitions.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Three.js</span>
+                <span class="project-tag">GSAP ScrollTrigger</span>
+                <span class="project-tag">WebGL</span>
+                <span class="project-tag">GLSL Shaders</span>
+              </div>
+              <div class="project-links">
+                <a href="#contact" class="magnetic-btn magnetic-target" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
+                  <span>Live Preview</span>
+                  <i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill magnetic-target" style="padding: 0.6rem 1rem; font-size: 0.85rem;">
+                  <i class="fa-brands fa-github"></i> Source
+                </a>
+              </div>
+            </div>
+            <div class="project-media">
+              <img src="assets/project_3.png" alt="Nebula Studio Spatial Website Screenshot" class="project-img" />
+            </div>
+          </article>
+
+          <!-- Project Card 4 -->
+          <article class="project-card">
+            <div class="project-info">
+              <span class="project-number">PROJECT // 04</span>
+              <h3 class="project-title">DevFlow — Cloud Workspace Canvas</h3>
+              <p class="project-desc">
+                A collaborative node-based architecture design tool enabling engineering teams to blueprint microservices with real-time multiplayer editing.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">HTML5 Canvas</span>
+                <span class="project-tag">WebSockets</span>
+                <span class="project-tag">Express</span>
+                <span class="project-tag">PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#contact" class="magnetic-btn magnetic-target" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
+                  <span>Live Preview</span>
+                  <i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill magnetic-target" style="padding: 0.6rem 1rem; font-size: 0.85rem;">
+                  <i class="fa-brands fa-github"></i> Source
+                </a>
+              </div>
+            </div>
+            <div class="project-media">
+              <img src="assets/project_4.png" alt="DevFlow Cloud Workspace Canvas Screenshot" class="project-img" />
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Experience & Impact Stats Section -->
+    <section class="section-padding stats-section" id="experience">
+      <div class="container">
+        <div class="stats-grid">
+          
+          <div class="stat-item">
+            <div class="stat-number" data-target="50">0+</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-number" data-target="99">0%</div>
+            <div class="stat-label">Client Satisfaction</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-number" data-target="5">0+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-number" data-target="15">0+</div>
+            <div class="stat-label">Awards & OSS Projects</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Development Workflow Section -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-label">Development Process</div>
+        <h2 class="section-title">How I Bring Products <span class="gradient-text">To Life</span></h2>
+
+        <div class="process-grid">
+          
+          <div class="process-step">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Discovery & Strategy</h3>
+            <p class="step-desc">
+              Understanding core project objectives, user personas, technical requirements, and architectural milestones.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <span class="step-num">02</span>
+            <h3 class="step-title">UX & Motion Design</h3>
+            <p class="step-desc">
+              Wireframing fluid user flows, interactive prototypes, micro-animations, and visual design tokens in Figma.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Clean Development</h3>
+            <p class="step-desc">
+              Authoring scalable, clean TypeScript/JS code, GSAP animations, and resilient APIs with strict component boundaries.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <span class="step-num">04</span>
+            <h3 class="step-title">Optimize & Deploy</h3>
+            <p class="step-desc">
+              Auditing Core Web Vitals, cross-browser compatibility testing, automated CI/CD deployment, and launch support.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Let's Work Together Section -->
+    <section class="section-padding" id="contact" style="background: rgba(10, 10, 12, 0.7);">
+      <div class="container">
+        <div class="contact-grid">
+          
+          <!-- Contact Left Info -->
+          <div>
+            <div class="section-label">Get In Touch</div>
+            <h2 class="contact-headline">Have an idea?<br>Let's build something <span class="gradient-text">extraordinary</span>.</h2>
+            <p class="contact-subtitle">
+              Whether you're starting a new project, looking for a full-stack developer, or wanting to elevate your brand's digital presence — my inbox is always open.
+            </p>
+
+            <div class="social-pills-row">
+              <a href="mailto:alex@rivera.dev" class="social-pill magnetic-target">
+                <i class="fa-solid fa-envelope"></i> alex@rivera.dev
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill magnetic-target">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill magnetic-target">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-pill magnetic-target">
+                <i class="fa-brands fa-x-twitter"></i> Twitter / X
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Right Form Card -->
+          <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              
+              <div class="form-group">
+                <input type="text" id="nameInput" class="form-input" placeholder=" " required />
+                <label for="nameInput" class="form-label">Your Name</label>
+              </div>
+
+              <div class="form-group">
+                <input type="email" id="emailInput" class="form-input" placeholder=" " required />
+                <label for="emailInput" class="form-label">Email Address</label>
+              </div>
+
+              <div class="form-group">
+                <input type="text" id="subjectInput" class="form-input" placeholder=" " required />
+                <label for="subjectInput" class="form-label">Project Type / Subject</label>
+              </div>
+
+              <div class="form-group">
+                <textarea id="messageInput" class="form-input" placeholder=" " required></textarea>
+                <label for="messageInput" class="form-label">Tell me about your project...</label>
+              </div>
+
+              <button type="submit" class="magnetic-btn form-submit-btn magnetic-target" id="submitBtn">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+          <div>
+            © <span id="currentYear">2026</span> Alex Rivera. Designed & Developed with ⚡ GSAP & Modern Web Tech.
+          </div>
+          
+          <div class="footer-clock">
+            <i class="fa-regular fa-clock" style="color: var(--accent-cyan);"></i>
+            <span id="localTimeText">San Francisco, CA (UTC-7) 10:45 AM</span>
+          </div>
+
+          <button class="scroll-top-btn magnetic-target" id="scrollTopBtn" aria-label="Scroll to top">
+            <i class="fa-solid fa-arrow-up"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Toast Notification -->
+  <div class="toast-msg" id="toastMsg">
+    <i class="fa-solid fa-circle-check" style="color: var(--accent-emerald); font-size: 1.2rem;"></i>
+    <span id="toastText">Message sent successfully! I will get back to you shortly.</span>
+  </div>
+
+  <!-- CDN JS Libraries -->
+  <!-- Three.js 3D WebGL Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- GSAP 3 & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <!-- SplitType for Clean Headline Characters/Words Splitting -->
+  <script src="https://unpkg.com/split-type"></script>
+  
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
+
+  <!-- Main JavaScript App Code -->
+  <script src="main.js"></script>
+</body>
+</html>
